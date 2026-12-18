@@ -14,6 +14,7 @@ document.addEventListener('keydown', event => {
     menu.focus();
   }
 });
+if (byId('prompt')) {
 const cards = [
   [byId('prompt').textContent, '“Could I draw a river on your map?”'],
   ['A friend is excited about a new pet. How could you keep the conversation going?', '“What does your pet like to do?”'],
@@ -37,5 +38,9 @@ byId('next').onclick = () => {
   byId('prompt').textContent = cards[index][0];
   reveal(false);
 };
+}
+if (byId('print')) {
 byId('print').hidden = false;
 byId('print').onclick = () => window.print();
+
+}
