@@ -23,7 +23,8 @@ nav .btn,#menu{min-height:45px;font-size:15px;padding-inline:19px}
 .btn:hover,button:hover{background:var(--ink);color:white;text-decoration:none}
 .hero,.row,.cards{display:grid;align-items:center}
 .hero{grid-template-columns:47% 51%;gap:2%;padding:clamp(42px,4vw,68px) 0 30px}
-.art{width:100%;height:auto;aspect-ratio:1;border-radius:clamp(22px,3vw,44px)}
+.art{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 40%;border-radius:clamp(22px,3vw,44px)}
+@media(min-width:821px){.hero h1{font-size:min(4.85vw,66px)}}
 .label{gap:12px}
 .label:before{content:"";width:32px;height:3px;background:var(--gold)}
 h1,h2,h3,blockquote{font:bold 40px/1.13 Georgia,serif;color:var(--ink);margin:0;letter-spacing:-1.4px}
