@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="49" fill="#08744f"/>
+<g fill="#ffda73"><circle cx="50" cy="50" r="45" fill="none" stroke="#ffda73" stroke-width="1.5"/>
+<g id="branch"><path d="M55 89Q-8 68 29 20" fill="none" stroke="#ffda73" stroke-width="1.7"/>
+<path transform="rotate(0 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+<path transform="rotate(18 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+<path transform="rotate(36 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+<path transform="rotate(54 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+<path transform="rotate(72 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+<path transform="rotate(90 50 50)" d="M33 81Q22 85 16 74Q27 74 33 81M33 81Q23 68 28 65Q34 70 33 81"/>
+</g><use href="#branch" transform="translate(100) scale(-1 1)"/>
+<path d="M50 15l2 6 7 1-5 4 1 7-5-4-5 4 1-7-5-4 7-1Z"/>
+<path fill="white" d="M30 39Q40 38 49 44V68Q41 62 30 63ZM70 39Q60 38 51 44V68Q59 62 70 63Z"/>
+<path d="M26 43h2v22q13 0 22 6 9-6 22-6V43h2v25q-13 0-24 6-11-6-24-6Z"/></g></svg>
